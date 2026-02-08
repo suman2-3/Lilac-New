@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+
+  /* 🌿 COLOR SYSTEM */
+  /* pulled visually from screenshot palette */
+
+  --color-background: #f7f5f1;
+  --color-foreground: #2d3e26;
+  --color-muted: #74796b;
+  --color-accent: #e8dfe6;
+
+  /* Typography colors mapped */
+  --color-text: var(--color-foreground);
+
+  /* ✍️ FONT TOKENS (wired from Next layout) */
+  --font-body: var(--font-body);
+  --font-display: var(--font-display);
+
+  /* 📏 SPACING SYSTEM */
+  --spacing-section: 7rem;
+  --spacing-container: 2rem;
+
+  /* 🔵 RADIUS */
+  --radius-soft: 1.5rem;
+
+  /* 🧱 CONTENT WIDTH */
+  --max-width-content: 1180px;
+
+  /* 🧭 TYPE SCALE (editorial tuned) */
+
+  --text-hero: clamp(3rem, 5vw, 4.25rem);
+  --text-h1: 2.5rem;
+  --text-h2: 1.75rem;
+
+  --text-body-lg: 1.125rem;
+  --text-body: 1rem;
+
+  /* Line heights */
+  --leading-tight: 1.1;
+  --leading-body: 1.65;
+
+  /* Tracking */
+  --tracking-display: -0.01em;
+}
+
+
+/* =====================================================
+   BASE STYLING
+   (sets foundation so components look right instantly)
+   ===================================================== */
+
+html, body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: var(--tracking-display);
+}
+
+/* Header scroll animations */
+.header-visible {
+  transform: translateY(0);
+}
+
+.header-hidden {
+  transform: translateY(-100%);
+}
+
+/* Global button cursor styling */
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
